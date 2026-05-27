@@ -1,2 +1,1 @@
-[ggilles.dev](ggilles.dev) |
-[ggilles.dev Website]
+[ggilles.dev](https://ggilles.dev)
