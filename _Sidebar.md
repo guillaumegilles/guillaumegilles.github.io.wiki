@@ -26,5 +26,9 @@
 - [[OSS Licenses]]
 - [[Zed]]
 
+# 🪟 Windows
+
+- [[Windows Domain]]
+- [[Active Directory]]
 
 
