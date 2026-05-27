@@ -16,3 +16,15 @@
 - [[thm-ai-security]]
 - [[]]
 
+# 🌱 Gardening
+
+- [[Crassula]]
+
+# 🧑🏻‍💻 Software Engineering
+
+- [[SWE]]
+- [[OSS Licenses]]
+- [[Zed]]
+
+
+
