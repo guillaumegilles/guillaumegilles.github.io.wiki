@@ -31,4 +31,6 @@
 - [[Windows Domain]]
 - [[Active Directory]]
 
+# 🧠 [[Learning]]
 
+# 🏙️ [[Society & Citizen]]
