@@ -1,0 +1,3 @@
+## Learning Math
+
+Mathematics is helpful when listening to people reason, because proof are fundamental in math. Being proficient in proof helps to spot weakness in reasoning and counter poor built reasoning. It can help to spot when people swap causalaty to correlation to justify poor arguments. Geometry proof is often cited to be accessible. For example Abraham Linclon read and reread *Elements* of Euclide to improve in logical reasoning.
