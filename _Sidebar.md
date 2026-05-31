@@ -15,6 +15,7 @@
 - [[spatial-navigation]]
 - [[thm-ai-security]]
 - [[multilanguage]]
+- [[UX Enshitification]]
 
 # 🌱 Gardening
 
