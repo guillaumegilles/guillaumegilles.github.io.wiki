@@ -1,0 +1,4 @@
+- like a slow progressive disease, user experience (UX) has been dregading over time for the last several decades.
+- World Wide Web was designed by people for people but now it is riddle with corporate greeds with data collection,  cookies, etc. => https://thatshubham.com/blog/news-audit
+- If your concerned with data privacy, in europe you spend several seconds looking for and clic on "continuer sans accepter" often on light grey font on white background.
+- Products were once a mean to achieve a goal, a [watch used to tell time](https://www.terrygodier.com/the-last-quiet-thing), etc. but they have slowly metamorphoses into unconcious toddler requiring constant attention : notification, updates, fixing broken links, etc.
