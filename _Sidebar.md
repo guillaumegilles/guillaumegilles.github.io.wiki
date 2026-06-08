@@ -9,7 +9,6 @@
 - [[like-glove]]
 - [[llm-jailbreak]]
 - [[low-logic]]
-- [[pedagogic-essay]]
 - [[sec0]]
 - [[shinylive]]
 - [[spatial-navigation]]
