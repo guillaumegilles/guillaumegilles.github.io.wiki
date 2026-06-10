@@ -1,40 +1,47 @@
-- [ ] Transférer les notes vers wiki/
+## AI Papers
+- [ ] kaggle learn => utiliser pour inspirer pour créer des chunk d’explication en blog. 
+- [ ] Google 5-Days
+	- [ ] ML / DL
+	- [ ] AI Agent
+	- [ ] Vibe Coding
+- [ ] Elements of Statistical Learning
 
-## Post
+## AI Dev
 
+### Vibe Coding
+- https://www.youtube.com/watch?v=Y68FF_nUSWE
 
-## Guide
-
-- [ ] AI Fundamental Papers
-
-- [ ] AI Dev
-  - [ ] Vibe Coding
-    - https://www.youtube.com/watch?v=Y68FF_nUSWE
-  - [ ] Agentic Development
-	- [ ] SDD
-	  - https://www.youtube.com/watch?v=mViFYTwWvcM
-	  - https://microsoftlearning.github.io/mslearn-github-copilot-dev/Instructions/Labs/LAB_AK_13_get-started-spec-driven-development.html#generate-the-tasksmd-file-using-the-specmd-planmd-and-constitutionmd
-	  - https://learn.microsoft.com/en-us/training/modules/spec-driven-development-github-spec-kit-greenfield-intro/1-introduction?pivots=text
-	  - https://www.youtube.com/watch?v=61K-2VRaC6s&list=PL4cUxeGkcC9h9RbDpG8ZModUzwy45tLjb
-	  - https://www.youtube.com/watch?v=a9eR1xsfvHg
-	  
-	  ## Overview
-
+### Agents
+- https://aaif.io/projects/agents-md/
 - https://docs.mistral.ai/agents/introduction
 - https://www.ibm.com/think/topics/agentic-ai
 
-## Copilot
+### Skills
+- https://env.dev/ai/agent-skills
+- https://openclaw.ai/blog/openclaw-agent-skill-workshop
+
+### MCP
+- https://aaif.io/projects/model-context-protocol/
+
+### SDD
+- https://www.youtube.com/watch?v=mViFYTwWvcM
+- https://microsoftlearning.github.io/mslearn-github-copilot-dev/Instructions/Labs/LAB_AK_13_get-started-spec-driven-development.html#generate-the-tasksmd-file-using-the-specmd-planmd-and-constitutionmd
+- https://learn.microsoft.com/en-us/training/modules/spec-driven-development-github-spec-kit-greenfield-intro/1-introduction?pivots=text
+- https://www.youtube.com/watch?v=61K-2VRaC6s&list=PL4cUxeGkcC9h9RbDpG8ZModUzwy45tLjb
+- https://www.youtube.com/watch?v=a9eR1xsfvHg
+
+### Copilot
 - https://docs.github.com/en/copilot/concepts/agents/coding-agent/about-coding-agent
 
-## Mistral
+### Models
 - https://docs.mistral.ai/models/devstral-2-25-12
 - https://www.youtube.com/watch?v=oV9tAkS2Xic
 - https://mistral.ai/fr/news/devstral
 
-## OpenHands
+### OpenHands
 - https://docs.openhands.dev/openhands/usage/cli/installation
 
-## Ollama
+### Ollama
 - https://www.youtube.com/watch?v=5RIOQuHOihY
 - https://docs.ollama.com/integrations/onyx
 - https://github.com/onyx-dot-app/onyx/blob/main/.cursor/skills/onyx-cli/SKILL.md
@@ -43,29 +50,13 @@
 
 ## [OpenCode](https://opencode.ai/fr)
 
-## Project
-- [ ] Lunch Reservation
-- [ ] DataViz
-- [ ] Cohere Labs
-- [ ] Autoresearch Kaggle Competition
-- [ ] Swift Text Editor ??
-
-------------
-===========*
-------------
 
 # 📌 To Do
 - [ ] Définir une ligne éditoriale [[🟦 LinkedIn]]
 - [ ] GitHub repo : ajouter social media preview pour chaque repo + description
 - [ ] Terminer Fortinet
 
-## Deep Learning
-- [ ] kaggle learn => utiliser pour inspirer pour créer des chunk d’explication en blog. 
-- [ ] Google 5-Days
-	- [ ] ML / DL
-	- [ ] AI Agent
-	- [ ] Vibe Coding
-- [ ] Elements of Statistical Learning
+
 
 ### Transformer & LLM
 - [5-Day Gen AI Intensive Course with Google](https://www.kaggle.com/learn-guide/5-day-genai)
