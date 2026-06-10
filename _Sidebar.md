@@ -1,6 +1,11 @@
 # Welcome [[Home]]!
 
+- [[🧠 Lifelong Leaner]]
 - [[Text Editing]]
+
+# AI
+
+- [[AI Layer Cake]]
 
 # Post Drafts
 
@@ -17,6 +22,7 @@
 - [[thm-ai-security]]
 - [[multilanguage]]
 - [[UX Enshitification]]
+- [[Online Presence]]
 
 # 🌱 Gardening
 
@@ -28,7 +34,7 @@
 - [[OSS Licenses]]
 - [[Zed]]
 
-# 🪟 Windows
+# 🪟 [[Windows]]
 
 - [[Windows Domain]]
 - [[Active Directory]]
