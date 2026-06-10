@@ -1,10 +1,14 @@
 ## AI Papers
 - [ ] kaggle learn => utiliser pour inspirer pour créer des chunk d’explication en blog. 
 - [ ] Google 5-Days
-	- [ ] ML / DL
-	- [ ] AI Agent
-	- [ ] Vibe Coding
+  - [ ] ML / DL
+  - [ ] AI Agent
+  - [ ] Vibe Coding
 - [ ] Elements of Statistical Learning
+- [5-Day Gen AI Intensive Course with Google](https://www.kaggle.com/learn-guide/5-day-genai)
+- [5-Day AI Agents Intensive Course with Google](https://www.kaggle.com/learn-guide/5-day-agents)
+- + https://cloud.google.com/blog/products/ai-machine-learning/a-devs-guide-to-production-ready-ai-agents?e=48754805&hl=en
+- [Stanford CME295 Transformers & LLMs | Autumn 2025](https://www.youtube.com/watch?v=Ub3GoFaUcds)_
 
 ## AI Dev
 
@@ -15,6 +19,8 @@
 - https://aaif.io/projects/agents-md/
 - https://docs.mistral.ai/agents/introduction
 - https://www.ibm.com/think/topics/agentic-ai
+- https://agents.md/
+- https://openai.com/fr-FR/index/agentic-ai-foundation/
 
 ### Skills
 - https://env.dev/ai/agent-skills
@@ -58,12 +64,6 @@
 
 
 
-### Transformer & LLM
-- [5-Day Gen AI Intensive Course with Google](https://www.kaggle.com/learn-guide/5-day-genai)
-- [5-Day AI Agents Intensive Course with Google](https://www.kaggle.com/learn-guide/5-day-agents)
-- + https://cloud.google.com/blog/products/ai-machine-learning/a-devs-guide-to-production-ready-ai-agents?e=48754805&hl=en
-- [Stanford CME295 Transformers & LLMs | Autumn 2025](https://www.youtube.com/watch?v=Ub3GoFaUcds)
-
 ## Local AI Agent
 - https://mitchellh.com/writing/my-ai-adoption-journey
 - Quel imac pour local llm
@@ -90,9 +90,6 @@
 - https://www.freecodecamp.org/news/how-to-benchmark-embedding-models-on-your-own-data/
 - https://www.freecodecamp.org/news/claude-code-essentials-exampro/
 - https://www.freecodecamp.org/news/learn-software-system-design/
-
-### Open Source project ??
-- ML/DL library with apple product : https://opensource.apple.com/projects/
 
 
 # 🗓️ Objectifs Annuels
