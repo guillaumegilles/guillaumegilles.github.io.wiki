@@ -2,6 +2,7 @@
 
 - [[🧠 Lifelong Leaner]]
 - [[Text Editing]]
+- [[🧑🏻‍💻 Penetration Testing]]
 
 # AI
 
@@ -38,6 +39,8 @@
 
 - [[Windows Domain]]
 - [[Active Directory]]
+
+# [[Network]]
 
 # 🧠 [[Learning]]
 
