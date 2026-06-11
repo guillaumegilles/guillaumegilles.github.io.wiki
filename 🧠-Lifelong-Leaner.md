@@ -61,8 +61,7 @@
 - [ ] Définir une ligne éditoriale [[🟦 LinkedIn]]
 - [ ] GitHub repo : ajouter social media preview pour chaque repo + description
 - [ ] Terminer Fortinet
-
-
+- https://www.college-de-france.fr/fr/chaire/stanislas-dehaene-psychologie-cognitive-experimentale-chaire-statutaire/events
 
 ## Local AI Agent
 - https://mitchellh.com/writing/my-ai-adoption-journey
@@ -90,7 +89,6 @@
 - https://www.freecodecamp.org/news/how-to-benchmark-embedding-models-on-your-own-data/
 - https://www.freecodecamp.org/news/claude-code-essentials-exampro/
 - https://www.freecodecamp.org/news/learn-software-system-design/
-
 
 # 🗓️ Objectifs Annuels
 - [ ] Khan Academy
