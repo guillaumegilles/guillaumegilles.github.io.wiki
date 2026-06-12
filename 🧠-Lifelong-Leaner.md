@@ -23,6 +23,9 @@
 - https://openai.com/fr-FR/index/agentic-ai-foundation/
 
 ### Skills
+- https://agentskills.io/home
+- https://anthropic.skilljar.com/introduction-to-agent-skills/434527
+- https://www.deeplearning.ai/courses/agent-skills-with-anthropic
 - https://env.dev/ai/agent-skills
 - https://openclaw.ai/blog/openclaw-agent-skill-workshop
 
