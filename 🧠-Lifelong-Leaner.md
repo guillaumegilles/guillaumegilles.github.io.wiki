@@ -4,9 +4,11 @@
   - [ ] ML / DL
   - [ ] [5-Day AI Agents Intensive Course with Google - Nov. 25](https://www.kaggle.com/learn-guide/5-day-agents)
   - [ ] [5-Day AI Agents: Intensive Vibe Coding Course With Google - Jun. 26](https://www.kaggle.com/competitions/5-day-ai-agents-intensive-vibecoding-course-with-google/overview)
+  - [ ] [5-Day Gen AI Intensive Course with Google](https://www.kaggle.com/learn-guide/5-day-genai)
+  - [ ] [A developer's guide to production-ready AI agents](https://cloud.google.com/blog/products/ai-machine-learning/a-devs-guide-to-production-ready-ai-agents?e=48754805&hl=en)
 - [ ] Elements of Statistical Learning
-- [5-Day Gen AI Intensive Course with Google](https://www.kaggle.com/learn-guide/5-day-genai)
-- [5-Day AI Agents Intensive Course with Google](https://www.kaggle.com/learn-guide/5-day-agents)
+
+
 - + https://cloud.google.com/blog/products/ai-machine-learning/a-devs-guide-to-production-ready-ai-agents?e=48754805&hl=en
 - [Stanford CME295 Transformers & LLMs | Autumn 2025](https://www.youtube.com/watch?v=Ub3GoFaUcds)_
 
