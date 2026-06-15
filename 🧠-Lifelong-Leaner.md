@@ -2,8 +2,8 @@
 - [ ] kaggle learn => utiliser pour inspirer pour créer des chunk d’explication en blog. 
 - [ ] Google 5-Days
   - [ ] ML / DL
-  - [ ] AI Agent
-  - [ ] Vibe Coding
+  - [ ] [5-Day AI Agents Intensive Course with Google - Nov. 25](https://www.kaggle.com/learn-guide/5-day-agents)
+  - [ ] [5-Day AI Agents: Intensive Vibe Coding Course With Google - Jun. 26](https://www.kaggle.com/competitions/5-day-ai-agents-intensive-vibecoding-course-with-google/overview)
 - [ ] Elements of Statistical Learning
 - [5-Day Gen AI Intensive Course with Google](https://www.kaggle.com/learn-guide/5-day-genai)
 - [5-Day AI Agents Intensive Course with Google](https://www.kaggle.com/learn-guide/5-day-agents)
