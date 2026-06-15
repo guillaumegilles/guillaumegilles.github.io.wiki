@@ -33,8 +33,13 @@
 
 ### MCP
 - https://aaif.io/projects/model-context-protocol/
+- https://www.anthropic.com/news/model-context-protocol
+- https://anthropic.skilljar.com/introduction-to-model-context-protocol
+- https://modelcontextprotocol.io/docs/getting-started/intro
+- https://www.deeplearning.ai/short-courses/mcp-build-rich-context-ai-apps-with-anthropic/
 
 ### SDD
+- https://www.deeplearning.ai/short-courses/spec-driven-development-with-coding-agents/
 - https://www.youtube.com/watch?v=mViFYTwWvcM
 - https://microsoftlearning.github.io/mslearn-github-copilot-dev/Instructions/Labs/LAB_AK_13_get-started-spec-driven-development.html#generate-the-tasksmd-file-using-the-specmd-planmd-and-constitutionmd
 - https://learn.microsoft.com/en-us/training/modules/spec-driven-development-github-spec-kit-greenfield-intro/1-introduction?pivots=text

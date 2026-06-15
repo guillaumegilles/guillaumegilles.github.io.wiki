@@ -24,6 +24,7 @@
 - [[multilanguage]]
 - [[UX Enshitification]]
 - [[Online Presence]]
+- [[ai-system-architecture]]
 
 # 🌱 Gardening
 
@@ -45,3 +46,8 @@
 # 🧠 [[Learning]]
 
 # 🏙️ [[Society & Citizen]]
+
+
+# Recipes
+
+- [[]]
