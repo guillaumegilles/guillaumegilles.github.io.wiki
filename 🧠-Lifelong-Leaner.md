@@ -243,4 +243,11 @@ Swe to cyber
 2. Hands On: jr pen tester
 3. Level Up: SOC level 1
 
+---
+
+Cyber Anthropological Map
+
+- https://wherewarlocksstayuplate.com/
+- https://miro.com/app/board/uXjVKqkOvlE=/
+
 # 🎆 Done!
