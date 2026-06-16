@@ -9,7 +9,7 @@
 - [ ] Elements of Statistical Learning
 
 
-- + https://cloud.google.com/blog/products/ai-machine-learning/a-devs-guide-to-production-ready-ai-agents?e=48754805&hl=en
+- https://cloud.google.com/blog/products/ai-machine-learning/a-devs-guide-to-production-ready-ai-agents?e=48754805&hl=en
 - [Stanford CME295 Transformers & LLMs | Autumn 2025](https://www.youtube.com/watch?v=Ub3GoFaUcds)_
 
 ## AI Dev
@@ -30,6 +30,7 @@
 - https://www.deeplearning.ai/courses/agent-skills-with-anthropic
 - https://env.dev/ai/agent-skills
 - https://openclaw.ai/blog/openclaw-agent-skill-workshop
+- https://cloud.google.com/blog/topics/developers-practitioners/level-up-your-agents-announcing-googles-official-skills-repository?hl=en
 
 ### MCP
 - https://aaif.io/projects/model-context-protocol/
