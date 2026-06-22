@@ -13,7 +13,6 @@
 - [[0din]]
 - [[ai-space]]
 - [[breathtaking-view]]
-- [[giskard-red]]
 - [[like-glove]]
 - [[llm-jailbreak]]
 - [[low-logic]]
@@ -47,6 +46,7 @@
 
 # 🏙️ [[Society & Citizen]]
 
+- [[OSINT]]
 
 # Recipes
 

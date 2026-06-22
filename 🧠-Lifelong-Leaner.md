@@ -1,3 +1,9 @@
+## Statistics
+- https://www.youtube.com/@kozyrkov/videos
+- https://kozyrkov.medium.com/
+- https://www.linkedin.com/pulse/ultimate-guide-starting-ai-cassie-kozyrkov/
+- https://www.openintro.org/book/os/
+
 ## AI Papers
 - [ ] kaggle learn => utiliser pour inspirer pour créer des chunk d’explication en blog. 
 - [ ] Google 5-Days
