@@ -3,7 +3,6 @@
 - [ ] Google 5-Days
   - [ ] ML / DL
   - [ ] [5-Day AI Agents Intensive Course with Google - Nov. 25](https://www.kaggle.com/learn-guide/5-day-agents)
-  - [ ] [5-Day AI Agents: Intensive Vibe Coding Course With Google - Jun. 26](https://www.kaggle.com/competitions/5-day-ai-agents-intensive-vibecoding-course-with-google/overview)
   - [ ] [5-Day Gen AI Intensive Course with Google](https://www.kaggle.com/learn-guide/5-day-genai)
   - [ ] [A developer's guide to production-ready AI agents](https://cloud.google.com/blog/products/ai-machine-learning/a-devs-guide-to-production-ready-ai-agents?e=48754805&hl=en)
 - [ ] Elements of Statistical Learning
@@ -251,3 +250,12 @@ Cyber Anthropological Map
 - https://miro.com/app/board/uXjVKqkOvlE=/
 
 # 🎆 Done!
+
+- [ ] [5-Day AI Agents: Intensive Vibe Coding Course With Google - Jun. 26](https://www.kaggle.com/competitions/5-day-ai-agents-intensive-vibecoding-course-with-google/overview)
+  - [ ] [Day 1 - The New SDLC with Vibe Coding](https://www.kaggle.com/whitepaper-the-new-SDLC-with-vibe-coding)
+    - [x] [Get started](https://codelabs.developers.google.com/getting-started-google-antigravity#0) with Antigravity 2.0 and IDE
+    - [x] [Build](https://codelabs.developers.google.com/deploy-from-aistudio-to-run?hl=en#0) a Web Application in AI Studio and Deploy to Cloud Run
+  - [ ] Day 2
+  - [ ] Day 3
+  - [ ] Day 4
+  - [ ] Day 5
