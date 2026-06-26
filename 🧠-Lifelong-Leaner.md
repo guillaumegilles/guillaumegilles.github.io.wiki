@@ -19,6 +19,18 @@
 
 ## AI Dev
 
+### A2A Protocols
+- [ ] [GitHub repo](https://github.com/a2aproject/A2A)
+- [ ] [DeepLearning.AI mini course](https://www.deeplearning.ai/courses/a2a-the-agent2agent-protocol)
+
+### Google agents-cli
+- [ ] [agents-cli](https://google.github.io/agents-cli/)
+- [ ] [GitHub repo](https://github.com/google/agents-cli)
+
+### Google ADK
+- [ ] [Agent Development Kit](https://adk.dev/)
+
+
 ### Vibe Coding
 - https://www.youtube.com/watch?v=Y68FF_nUSWE
 
@@ -69,8 +81,6 @@
 - https://github.com/onyx-dot-app/onyx/blob/main/.cursor/skills/onyx-cli/SKILL.md
 
 ## [LM Studio](https://lmstudio.ai/)
-
-## [OpenCode](https://opencode.ai/fr)
 
 
 # 📌 To Do
