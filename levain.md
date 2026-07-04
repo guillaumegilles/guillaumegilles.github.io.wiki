@@ -1,0 +1,2 @@
+- **Day 1**. In a jar, mix 30g water + 30g flour, stir well, place the lid loose and leave on the counter. It needs to be in a warm spot, move it in the warmest spot in your house. Do NOT overheat it though. [TIP] you could place it in the oven with the light on. Make sure you don't forget about it and bake it.
+- https://littlespoonfarm.com/how-to-feed-maintain-sourdough-starter/

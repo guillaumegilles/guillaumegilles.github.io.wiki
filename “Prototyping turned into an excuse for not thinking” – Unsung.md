@@ -1,0 +1,1 @@
+[“Prototyping turned into an excuse for not thinking” – Unsung](https://unsung.aresluna.org/prototyping-turned-into-an-excuse-for-not-thinking)

@@ -1,0 +1,12 @@
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*~
+.obsidian/
+.trash/
+
+# Telekasten working dirs (uncomment to keep them out of the wiki)
+# journal/
+# templates/

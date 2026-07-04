@@ -1,53 +1,22 @@
-# Welcome [[Home]]!
+# [[Home]]
 
+**Hubs**
 - [[🧠 Lifelong Leaner]]
-- [[Text Editing]]
 - [[🧑🏻‍💻 Penetration Testing]]
-
-# AI
-
-- [[AI Layer Cake]]
-
-# Post Drafts
-
-- [[0din]]
-- [[ai-space]]
-- [[breathtaking-view]]
-- [[like-glove]]
-- [[llm-jailbreak]]
-- [[low-logic]]
-- [[sec0]]
-- [[shinylive]]
-- [[spatial-navigation]]
-- [[thm-ai-security]]
-- [[multilanguage]]
-- [[UX Enshitification]]
-- [[Online Presence]]
-- [[ai-system-architecture]]
-
-# 🌱 Gardening
-
-- [[Crassula]]
-
-# 🧑🏻‍💻 Software Engineering
-
+- [[Network]]
+- [[Learning]]
 - [[SWE]]
-- [[OSS Licenses]]
-- [[Zed]]
+- [[Society-&-Citizen]]
 
-# 🪟 [[Windows]]
+**Themes**
+- [🍳 Recipes & Food](Home#recipes--food)
+- [🌐 Networking](Home#networking)
+- [🔐 Security & Pentesting](Home#security--pentesting)
+- [🐧 Linux & CLI](Home#linux--cli)
+- [🤖 AI & Machine Learning](Home#ai--machine-learning)
+- [💻 Software & Dev Tools](Home#software--dev-tools)
+- [📚 Reading & Ideas](Home#reading--ideas)
+- [🌱 Life & Society](Home#life--society)
+- [🗒️ Blog-post Drafts](Home#blog-post-drafts)
 
-- [[Windows Domain]]
-- [[Active Directory]]
-
-# [[Network]]
-
-# 🧠 [[Learning]]
-
-# 🏙️ [[Society & Citizen]]
-
-- [[OSINT]]
-
-# Recipes
-
-- [[]]
+_🌱 Gardening: [[Crassula]]_

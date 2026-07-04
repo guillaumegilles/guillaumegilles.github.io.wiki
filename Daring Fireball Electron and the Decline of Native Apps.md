@@ -1,0 +1,1 @@
+[Daring Fireball: Electron and the Decline of Native Apps](https://daringfireball.net/2018/12/electron_and_the_decline_of_native_apps)

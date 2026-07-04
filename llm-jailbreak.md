@@ -1,7 +1,4 @@
----
-title: "Jailbreaking LLM"
-draft: true
----
+# Jailbreaking LLM
 
 ::: {.callout-tip}
 https://0din.ai/research/quick_start
