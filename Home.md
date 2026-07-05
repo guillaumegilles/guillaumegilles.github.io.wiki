@@ -64,6 +64,11 @@ the deck and can stamp the note for you:
 ./scripts/anki_add.py --list ip
 ```
 
+**From Neovim** (even faster): put the fact on a line as `Front :: Back`, then press
+`<leader>za` — on the current line (normal mode) or a visual selection. It auto-fills
+the source note from the filename, prompts for tags, and adds the card (cloze is
+auto-detected from `{{c1::…}}`).
+
 Which notes deserve cards? Short, atomic **facts/definitions/commands** you want to
 *recall* (CLI flags, protocol/port facts, security definitions). Verbose reference
 material (recipes, essays, how-to guides) stays as notes only.
