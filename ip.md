@@ -3,6 +3,8 @@ tags:
   - protocols
 ---
 
+> 📇 **Anki** · Big-Fat-Deck · #Network
+
 ## IP Addresses
 
 Briefly, an IP address (or Internet Protocol) address can be used as a way of identifying a host on a network for a period of time, where that IP address can then be associated with another device without the IP address changing. First, let's split up precisely what an IP address is in the diagram below:

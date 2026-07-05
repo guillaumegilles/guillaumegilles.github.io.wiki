@@ -8,6 +8,8 @@ description: |
 image: ../assets/metasploit-framework.qmd
 ---
 
+> 📇 **Anki** · Big-Fat-Deck · #Cybersecurity
+
 ## Running MSF
 
   ```sh

@@ -6,6 +6,8 @@ tags:
   - ai
 ---
 
+> 📇 **Anki** · Big-Fat-Deck · #Machine-Learning
+
 ## Splitting Data with tidymodels::rsample
 
 [rsample](https://rsample.tidymodels.org/index.html) create an R object, `data_split` in our case, that contains the information on _how_ to split the data. By default, the proportion of data to be retained for modeling is $3/4$. 

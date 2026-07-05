@@ -1,3 +1,5 @@
+> 📇 **Anki** · Big-Fat-Deck · #Network
+
 **Domain Name System (DNS)** is like the phonebook of the internet. It helps us find the right number (an [[IP]] address) for a given name (a domain such as `www.google.com`). Without DNS, we would need to memorize long, often complex IP addresses for every website we visit. DNS makes our lives easier by allowing us to use human-friendly names to access online resources. DNS bridges the gap between these two, so we can just type `www.google.com` without needing to remember the underlying IP address.
 
 ## DNS Hierarchy

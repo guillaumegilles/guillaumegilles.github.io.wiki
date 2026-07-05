@@ -3,6 +3,8 @@ tags:
   - Protocols
 ---
 
+> 📇 **Anki** · Big-Fat-Deck · #Network
+
 ## Uer Datagram Protocol
 
 UDP provides faster connectionless communication than [[Transmission Control Protocol]] without guaranteed delivery. Allows for fast, connectionless communication, which operates without error recovery. This makes it ideal for applications that require speed over reliability, such as streaming services. UDP operates at the Transport Layer.

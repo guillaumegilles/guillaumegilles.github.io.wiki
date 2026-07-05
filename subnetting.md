@@ -1,3 +1,5 @@
+> 📇 **Anki** · Big-Fat-Deck · #Network
+
 As we've previously discussed throughout the module so far, Networks can be found in all shapes and sizes - ranging from small to large. Subnetting is the term given to splitting up a network into smaller, miniature networks within itself. Think of it as slicing up a cake for your friends. There's only a certain amount of cake to go around, but everybody wants a piece. Subnetting is you deciding who gets what slice & reserving such a slice of this metaphorical cake.
 
 Take a business, for example; You will have different departments such as:

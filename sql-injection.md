@@ -6,6 +6,8 @@ description: |
 #image:
 ---
 
+> 📇 **Anki** · Big-Fat-Deck · #Cybersecurity
+
 [SQL injection](https://owasp.org/Top10/A03_2021-Injection/) rank third in the
 [OWASP top 10 web vulnerabilities](https://owasp.org/www-project-top-ten/).
 

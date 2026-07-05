@@ -4,6 +4,8 @@ updated: 2025-06-12 19:22:10Z
 created: 2025-06-22 18:51:29Z
 ---
 
+> 📇 **Anki** · Big-Fat-Deck · #Machine-Learning
+
 When first created, all of the network's weight are set randomly: the network doesn't _know_ anything yet. How does a neural network _learn_?
 
 The **loss function** measure the disparity between the model prediction and the target's true value. Basically it tell us how far away the model is from the truth of his training dataset. During the training phase, the loss function is used as a guide to find the correct value for each weights, where a lower loss functionis better. In other words, the loss function tells the neural network its objective.

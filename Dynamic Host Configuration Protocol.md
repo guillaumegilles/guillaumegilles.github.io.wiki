@@ -5,6 +5,8 @@ aliases:
   - DHCP
 ---
 
+> 📇 **Anki** · Big-Fat-Deck · #Network
+
 **DHCP** simplifies network management by automatically assigning [[ip#Internet Protocol]] addresses, significantly reducing the administrative workload. This automation ensures that each device connected to the network receives a unique IP address, preventing conflicts and duplication of addresses. Furthermore, DHCP recycles IP addresses that are no longer in use when devices disconnect from the network, optimizing the available address pool.
 
 ## How DHCP Works

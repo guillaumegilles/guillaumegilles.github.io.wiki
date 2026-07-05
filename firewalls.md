@@ -1,3 +1,5 @@
+> 📇 **Anki** · Big-Fat-Deck · #Cybersecurity
+
 A firewall is a device within a [[network]] responsible for determining what traffic is allowed to enter and exit. Think of a firewall as border security for a network. An administrator can configure a firewall to permit or deny traffic from entering or exiting a network based on numerous factors such as:
 
 - Where the traffic is coming from? (has the firewall been told to accept/deny traffic from a specific network?)

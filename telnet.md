@@ -5,6 +5,8 @@ description: |
   remote system.
 ---
 
+> 📇 **Anki** · Big-Fat-Deck · #Network
+
 Telnet is a client-server application protocol that provides access to virtual
 terminals of remote systems on local area networks or the Internet. Bound,
 by default, to [port](./port.qmd) `23/tcp`. It is a protocol for bidirectional

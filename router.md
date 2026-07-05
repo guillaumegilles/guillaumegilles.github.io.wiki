@@ -1,3 +1,5 @@
+> 📇 **Anki** · Big-Fat-Deck · #Network
+
 ### Routers
 
 It's a router's job to connect [[networking]] and pass data between them. It does this by using routing (hence the name router!).

@@ -3,6 +3,8 @@ tags:
   - Networking
 ---
 
+> 📇 **Anki** · Big-Fat-Deck · #Network
+
 Ping uses [[ICMP]] (Internet Control Message Protocol) [[packets]] to determine the performance of a connection between devices, for example, if the connection exists or is reliable.
 
 The time taken for ICMP packets travelling between devices is measured by ping, such as in the screenshot below. This measuring is done using ICMP's echo packet and then ICMP's echo reply from the target device.

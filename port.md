@@ -1,3 +1,5 @@
+> 📇 **Anki** · Big-Fat-Deck · #Network
+
 Ports are virtual points where network connections begin and end. They are software-based and managed by the host operating system. It functions at the **Layer 3** of the [[osi-model]]. Ports are associated with a specific process or service and allow computers to differentiate between different traffic types (SSH traffic flows to a different port than web requests to access a website even though the access requests are sent over the same network connection).
 
 A port can be thought of as a window or door on a house (the house being a remote system), if a window or door is left open or not locked correctly, we can often gain unauthorized access to a home. This is similar in computing.

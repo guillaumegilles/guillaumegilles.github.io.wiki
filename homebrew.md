@@ -1,15 +1,13 @@
----
-title: "🍺 Homebrew"
----
-
 > 📇 **Anki** · Big-Fat-Deck · #CLI
 
-### `install`
+## `install`
 
-### `uninstall`
+## `uninstall`
 
-### `bundle`
-- **Creates `Brewfile`**.
+## `bundle`
+
+**Creates `Brewfile`**.
   ```shell
   brew bundle dump --describe
   ```
+

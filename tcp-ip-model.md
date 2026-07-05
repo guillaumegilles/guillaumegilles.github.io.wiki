@@ -3,6 +3,8 @@ tags:
   - network
 ---
 
+> 📇 **Anki** · Big-Fat-Deck · #Network
+
 Very similar to how the [[osi-model]] works, information is added to each layer of the TCP model as the piece of data, or [[packets]], traverses it. As you may recall, this process is known as [[encapsulation]] - where the reverse of this process is decapsulation.
 
 One defining feature of TCP is that it is connection-based, which means that TCP must establish a connection between both a client and a device acting as a server before data is sent.

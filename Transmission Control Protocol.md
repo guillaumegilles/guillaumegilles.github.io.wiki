@@ -4,6 +4,9 @@ tags:
 aliases:
   - TCP
 ---
+
+> 📇 **Anki** · Big-Fat-Deck · #Network
+
 ## **T**ransmission **C**ontrol **P**rotocol
   
 > Offers **reliable**, connection-oriented transmission with error recovery,meaning that a connection between a client and a server must be established before data can be sent. The server must be in a listening state awaiting connection requests from clients. TCP Ensures reliable data transmission through error checking and recovery, operating at the [[Networking#4. Transport layer]]. It establishes a connection between sender and receiver to guarantee the delivery of data in the correct order.

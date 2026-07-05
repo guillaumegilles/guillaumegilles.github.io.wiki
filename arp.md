@@ -3,6 +3,8 @@ tags:
   - Protocols
 ---
 
+> 📇 **Anki** · Big-Fat-Deck · #Network
+
 Recalling from our previous tasks that devices can have two identifiers: A [[mac]] address and an [[ip]] address, the **A**ddress **R**esolution **P**rotocol or ARP for short, is the technology that is responsible for allowing devices to identify themselves on a network.
 
 Simply, ARP allows a device to associate its MAC address with an IP address on the network. Each device on a network will keep a log of the MAC addresses associated with other devices.

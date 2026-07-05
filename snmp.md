@@ -7,6 +7,8 @@ deription: |
   routers, network switches, servers, workstations, printers, and more.
 ---
 
+> 📇 **Anki** · Big-Fat-Deck · #Network
+
 SNMP Community strings provide information and statistics about a router or device,
 helping us gain access to it. The manufacturer default community strings of public
 and private are often unchanged.

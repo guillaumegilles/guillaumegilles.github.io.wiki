@@ -1,3 +1,5 @@
+> 📇 **Anki** · Big-Fat-Deck · #Network
+
 ##
 
 In [[Networking]] **topology** refers to the design or _look_ of the network.

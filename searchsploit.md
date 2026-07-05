@@ -6,6 +6,8 @@ description: |
 image: ../assets/exploitdb.svg
 ---
 
+> 📇 **Anki** · Big-Fat-Deck · #Cybersecurity
+
 ## Installing
 
   ```sh
