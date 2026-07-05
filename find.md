@@ -3,6 +3,8 @@ tags:
   - CLI
 ---
 
+> 📇 **Anki** · Big-Fat-Deck · #CLI
+
 As the name suggests, this built-in utility is used to locate files within the file system. Here's a simple version of the command: `find <starting_point> -name <filename>`.
 
 ```shell

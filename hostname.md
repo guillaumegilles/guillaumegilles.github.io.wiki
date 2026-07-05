@@ -4,6 +4,8 @@ tags:
   - CMD
 ---
 
+> 📇 **Anki** · Big-Fat-Deck · #CLI
+
 `hostname`: sets or prints the name of the current host system
 
 ```sh

@@ -4,6 +4,8 @@ tgas:
   - CMD
 ---
 
+> 📇 **Anki** · Big-Fat-Deck · #CLI
+
 ist the contents of the current directory using the command: `dir`
 
 ```shell

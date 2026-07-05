@@ -3,6 +3,8 @@ tags:
   - CLI
 ---
 
+> 📇 **Anki** · Big-Fat-Deck · #CLI
+
 In real-world environments, you’ll often need to check disk usage or available space, especially before running tools or analyzing logs. A simple command for readable output is: `df -h`.
 
 ```shell

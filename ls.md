@@ -3,6 +3,8 @@ tags:
   - CLI
 ---
 
+> 📇 **Anki** · Big-Fat-Deck · #CLI
+
 ```shell
 cry0l1t3@htb[~]$ ls
 

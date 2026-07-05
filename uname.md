@@ -3,6 +3,8 @@ tags:
   - CLI
 ---
 
+> 📇 **Anki** · Big-Fat-Deck · #CLI
+
 `uname` prints basic information information about the operating system name and system hardware.
 
 ## Options

@@ -5,6 +5,8 @@ description : |
   tables, etc.
 ---
 
+> 📇 **Anki** · Big-Fat-Deck · #CLI #Network
+
 Displays active TCP connections, ports on which the computer is listening,
 Ethernet statistics, the IP routing table, IPv4 statistics (for the IP, ICMP,
 TCP, and UDP protocols), and IPv6 statistics (for the IPv6, ICMPv6, TCP over

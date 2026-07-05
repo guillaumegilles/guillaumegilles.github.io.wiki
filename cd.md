@@ -3,6 +3,8 @@ tags:
   - CLI
 ---
 
+> 📇 **Anki** · Big-Fat-Deck · #CLI
+
 To walk through the filesystem, we can use: cd <directory>. For example: cd Documents, and this will change our directory to Documents, as shown below
 
 ## `cd ..`

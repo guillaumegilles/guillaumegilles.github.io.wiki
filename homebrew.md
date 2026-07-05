@@ -2,6 +2,8 @@
 title: "🍺 Homebrew"
 ---
 
+> 📇 **Anki** · Big-Fat-Deck · #CLI
+
 ### `install`
 
 ### `uninstall`

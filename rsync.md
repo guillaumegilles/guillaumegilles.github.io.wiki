@@ -7,6 +7,8 @@ description: |
 image: ./assets/rsync.png
 ---
 
+> 📇 **Anki** · Big-Fat-Deck · #CLI
+
 The main stages of an `rsync` transfer are:
 
 1. `rsync` establishes a connection to the remote host and spawn another `rsync`
