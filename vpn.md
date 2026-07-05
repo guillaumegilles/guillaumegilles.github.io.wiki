@@ -1,3 +1,5 @@
+> 📇 **Anki** · Big-Fat-Deck · #Network
+
 A Virtual Private Network (or **VPN** for short) is a technology that allows devices on separate networks to communicate securely by creating a dedicated path between each other over the Internet (known as a **tunnel**). It is a secured communications channel over shared public networks to connect to a private network (i.e., an employee remotely connecting to their company's corporate network from their home). VPNs provide a degree of privacy and security by encrypting communications over the channel to prevent eavesdropping and access to data traversing the channel.
 
 ![](assets/vpn.svg)

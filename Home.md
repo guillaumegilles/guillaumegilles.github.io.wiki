@@ -4,6 +4,79 @@ Welcome to my personal wiki — a digital garden of notes at various stages of r
 
 > Browse by theme below, use the sidebar, or full-text search in your editor.
 
+---
+
+## 🗂️ About this repo
+
+This repository is **two tools sharing one knowledge base**:
+
+| Layer | Tool | Role |
+| ----- | ---- | ---- |
+| **Notes** | this Git repo — a GitHub **Wiki** | *understanding*: full explanations, context, `[[wikilinks]]`, images |
+| **Flashcards** | **Anki** (deck `Big-Fat-Deck`) | *recall*: one atomic fact per card, reviewed with spaced repetition |
+
+The notes are the **source of truth**; flashcards are derived from them. Both are
+plain Markdown / plain data, so nothing is locked into a proprietary app.
+
+### How it's edited & published
+
+- **Written in Neovim** with [telekasten.nvim](https://github.com/renerocksai/telekasten.nvim)
+  (flat vault, human-readable filenames, `#tags`, `[[wikilinks]]`). Fuzzy-find with
+  `<leader>z`, browse tags with `<leader>zt`.
+- **Published as a GitHub Wiki** — so every file must stay Wiki-compatible:
+  `[[wikilinks]]`, `_Sidebar.md`, `_Footer.md`, `Home.md`, no folder-per-note.
+- `Home.md` (this page) and `_Sidebar.md` are the curated maps of content.
+
+### Wiki ⇄ Anki linking
+
+Notes that have flashcards are wired to the deck **both ways**:
+
+- **On the note** (top of the file): a marker line —
+  `> 📇 **Anki** · Big-Fat-Deck · #Network` — plus the matching `#tag`.
+- **On the card**: a hierarchical tag `wiki::<note-slug>` (e.g. `wiki::sql-injection`).
+
+So you can pivot in either direction:
+
+- *Card → note*: read the `wiki::…` tag, open that note in the wiki.
+- *Note → cards*: in Anki search `tag:wiki::ip`, or list all wiki-sourced cards
+  with `tag:wiki::*`.
+- The `#tags` (`#Network`, `#Cybersecurity`, `#Machine-Learning`, `#CLI`, …) use the
+  **same vocabulary** as the Anki tags, so both systems browse alike.
+
+### Adding flashcards while you write
+
+Anki must be **open** (the [AnkiConnect](https://ankiweb.net/shared/info/2055492159)
+add-on serves an API on `:8765`). Then use the helper script — it dedupes against
+the deck and can stamp the note for you:
+
+```sh
+# add a Basic card sourced from the ip.md note (auto-tags wiki::ip) and stamp the note
+./scripts/anki_add.py -f "What is an IP address?" \
+    -b "Four octets identifying a host on a network." -t Network -s ip --mark
+
+# cloze card
+./scripts/anki_add.py --cloze -f "CVSS High = {{c1::7.0-8.9}}" -t Cybersecurity -s "Common Vulnerability Scoring System"
+
+# interactive (prompts for each field)
+./scripts/anki_add.py -s ip -t Network
+
+# list cards already sourced from a note
+./scripts/anki_add.py --list ip
+```
+
+Which notes deserve cards? Short, atomic **facts/definitions/commands** you want to
+*recall* (CLI flags, protocol/port facts, security definitions). Verbose reference
+material (recipes, essays, how-to guides) stays as notes only.
+
+### Reviewing
+
+Just open Anki and study `Big-Fat-Deck` as usual. To drill one topic, filter by tag
+(e.g. `tag:Network` or `tag:wiki::*` for everything sourced from this wiki).
+
+---
+
+> Browse the notes by theme below.
+
 ## 🍳 Recipes & Food
 
 - [[Amendes grillées]]
