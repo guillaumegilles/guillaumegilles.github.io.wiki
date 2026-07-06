@@ -215,6 +215,7 @@ Just open Anki and study `Big-Fat-Deck` as usual. To drill one topic, filter by 
 - [[script]]
 - [[searchsploit]]
 - [[seclists]]
+- [[sherlock]]
 - [[smb]]
 - [[social-engineering]]
 - [[sql-injection]]
