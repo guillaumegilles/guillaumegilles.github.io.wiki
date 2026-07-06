@@ -139,6 +139,7 @@ Complete HTB Academy modules for CJCA path:
   - [ ] [5-Day Gen AI Intensive Course with Google](https://www.kaggle.com/learn-guide/5-day-genai)
   - [ ] [A developer's guide to production-ready AI agents](https://cloud.google.com/blog/products/ai-machine-learning/a-devs-guide-to-production-ready-ai-agents?e=48754805&hl=en)
 - [ ] Elements of Statistical Learning
+- [ ] [Mastering Agentic Techniques: AI Agent Reinforcement Learning](https://developer.nvidia.com/blog/mastering-agentic-techniques-ai-agent-reinforcement-learning/)
 
 - <https://cloud.google.com/blog/products/ai-machine-learning/a-devs-guide-to-production-ready-ai-agents?e=48754805&hl=en>
 - [Stanford CME295 Transformers & LLMs | Autumn 2025](https://www.youtube.com/watch?v=Ub3GoFaUcds)_
