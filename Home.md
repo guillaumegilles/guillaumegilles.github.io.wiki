@@ -276,7 +276,6 @@ Just open Anki and study `Big-Fat-Deck` as usual. To drill one topic, filter by 
 - [[hg-transformers]]
 - [[kaggle]]
 - [[llm-jailbreak]]
-- [[Loss Function]]
 - [[On the Measure of Intelligence]]
 - [[Splitting data set]]
 - [[thm-ai-security]]
