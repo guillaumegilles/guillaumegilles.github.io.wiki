@@ -1,8 +1,4 @@
----
-title: "🗃️ Enumeration"
-#description: 
-#image:
----
+# 🗃️ Enumeration
 
 ## Sevice Scanning
 
@@ -12,22 +8,18 @@ that performs some useful function for other users or computers. We call these
 specialized machines that host these useful services "servers" instead of
 workstations, allowing users to interact with and consume these various services.
 
-Often a service will look to identify itself by displaying a banner once a 
-connection is initiated. [Nmap](./Cheatsheets/nmap.qmd) will attempt to grab
-the banners if the syntax `nmap -sV --script=banner <target>` is specified.
+Often a service will look to identify itself by displaying a banner once a
+connection is initiated. [[nmap]] will attempt to grab the banners if the syntax
+`nmap -sV --script=banner <target>` is specified.
 
-::: {.callout-note}
-#### How does Nmap determine the service running on the port?
-  Nmap uses a `port-services` database of well-known services in order
+### How does Nmap determine the service running on the port?
+
+Nmap uses a `port-services` database of well-known services in order
 to determine the service running on a particular port. It later also
 sends some service-specific requests to that port to determine the
 service version & any additional information about it. Thus, Nmap is
 mostly but not always correct about the service info for a particular
 port.
-:::
-
-
-
 
 ## Web Enumeration
 
@@ -43,10 +35,10 @@ are appropriately patched.
 Navigating web pages and clicking all the available links may reveal some data,
 but most of web pages are not accessible by manually cliking his way over the web.
 It is a good practice to search for any hidden _folders_ that are not intended for
-public access. **Directory busting** is a brute-force technique to automatically 
+public access. **Directory busting** is a brute-force technique to automatically
 search hidden web folders or pages. A great tool for this, is [GoBuster](./Cheatsheets/gobuster.qmd).
 
-SecLists = https://github.com/danielmiessler/SecLists
+SecLists = <https://github.com/danielmiessler/SecLists>
 
 ### Banner Grabbing / Web Server Headers
 
@@ -90,16 +82,16 @@ Whatweb is a handy tool and contains much functionality to automate web applicat
 
 ### Certificates
 
-SSL/TLS certificates are another potentially valuable source of information if HTTPS is in use. Browsing to https://10.10.10.121/ and viewing the certificate reveals the details below, including the email address and company name. These could potentially be used to conduct a phishing attack if this is within the scope of an assessment.
+SSL/TLS certificates are another potentially valuable source of information if HTTPS is in use. Browsing to <https://10.10.10.121/> and viewing the certificate reveals the details below, including the email address and company name. These could potentially be used to conduct a phishing attack if this is within the scope of an assessment.
 
 ### Robots.txt
 
 It is common for websites to contain a robots.txt file, whose purpose is to instruct search engine web crawlers such as Googlebot which resources can and cannot be accessed for indexing. The robots.txt file can provide valuable information such as the location of private files and admin pages. In this case, we see that the robots.txt file contains two disallowed entries.
 
-Navigating to http://10.10.10.121/private in a browser reveals a HTB admin login page.
+Navigating to <http://10.10.10.121/private> in a browser reveals a HTB admin login page.
 
 ### Source Code
 
 It is also worth checking the source code for any web pages we come across. We can hit [CTRL + U] to bring up the source code window in a browser. This example reveals a developer comment containing credentials for a test account, which could be used to log in to the website.
 
-### https://www.wappalyzer.com/
+### <https://www.wappalyzer.com/>

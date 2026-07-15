@@ -1,5 +1,6 @@
- > AI is one of the most powerful forces shaping the world today. It is not a clever app or a single model; it is essential infrastructure, like electricity and the internet.
->
+> AI is one of the most powerful forces shaping the world today. It is not a
+> clever app or a single model; it is essential infrastructure, like electricity
+> and the internet.
 > __ Jensen Huang
 
 Similar to [[osi-model]], Jensen decomposed AI into **5 first principle layers**^[In philosophy and science, a first principle is a basic proposition or assumption that cannot be deduced from any other proposition or assumption.]: Energy, Chips, Infrastructure, Models, Applications.

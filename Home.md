@@ -139,7 +139,7 @@ Just open Anki and study `Big-Fat-Deck` as usual. To drill one topic, filter by 
 - [[Velouté de patate douce et beurre de cacahuètes]]
 - [[Yaki Udon (Stir Fried Udon Noodles)]]
 
-## 🌐 Networking
+## Networking
 
 - [[arp]]
 - [[Domain Name System (DNS)]]

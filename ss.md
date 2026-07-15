@@ -2,4 +2,4 @@
 
 > 📇 **Anki** · Big-Fat-Deck · #CLI
 
-- `ss`: investigates sockets
+Investigate / list network sockets :: `ss`
