@@ -218,6 +218,10 @@ Complete HTB Academy modules for CJCA path:
 - <https://docs.ollama.com/integrations/onyx>
 - <https://github.com/onyx-dot-app/onyx/blob/main/.cursor/skills/onyx-cli/SKILL.md>
 
+### New terminology (harness, loop, orchestrator...)
+- https://addyosmani.com/blog/future-agentic-coding/
+
+
 ## [LM Studio](https://lmstudio.ai/)
 
 # 📌 To Do
